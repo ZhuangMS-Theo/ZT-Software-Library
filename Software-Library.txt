@@ -1,5 +1,5 @@
 Chrome | 浏览器 | Google Chrome 浏览器 | https://www.google.cn/chrome/ | https://www.google.cn/chrome/static/images/chrome-logo-m100.svg |
-微信 | 社交通讯 | 微信即时通讯 | https://pc.weixin.qq.com/ |
+微信 | 社交通讯 | 微信即时通讯 | https://pc.weixin.qq.com/ | https://res.wx.qq.com/t/wx_fed/base/portal/windows/res/assets/logo.ca85d20a32.svg |
 QQ | 社交通讯 | QQ即时通讯 | https://im.qq.com/index/#/windows |
 钉钉 | 办公协作 | 阿里巴巴企业办公平台 | https://www.dingtalk.com/download |
 百度网盘 | 云存储 | 百度云盘文件存储 | https://pan.baidu.com/download | https://nd-static.bdstatic.com/m-static/wp-brand/img/wp-logo.ad8119c1.png |
