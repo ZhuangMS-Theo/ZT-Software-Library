@@ -1,1 +1,8 @@
 Chrome | 浏览器 | Google Chrome 浏览器 | https://www.google.cn/chrome/ | https://www.google.cn/chrome/static/images/chrome-logo-m100.svg |
+微信 | 社交通讯 | 微信即时通讯 | https://pc.weixin.qq.com/ |
+QQ | 社交通讯 | QQ即时通讯 | https://im.qq.com/index/#/windows |
+钉钉 | 办公协作 | 阿里巴巴企业办公平台 | https://www.dingtalk.com/download |
+百度网盘 | 云存储 | 百度云盘文件存储 | https://pan.baidu.com/download | https://nd-static.bdstatic.com/m-static/wp-brand/img/wp-logo.ad8119c1.png |
+WPS Office | 办公软件 | WPS Office办公套件 | https://www.wps.cn/ | https://qn.cache.wpscdn.cn/encs/plus/img/office.8b4c2ed.svg |
+搜狗拼音输入法 | 输入法 | 搜狗拼音中文输入法 | https://shurufa.sogou.com/ |
+哔哩哔哩 | 视频平台 | Bilibili弹幕视频网站 | https://app.bilibili.com/ | https://i0.hdslb.com/bfs/archive/87a5d03581e326f4f818cab3212ce471d1f6a064.png |
